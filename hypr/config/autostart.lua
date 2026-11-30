@@ -6,5 +6,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("xhost +SI:localuser:root")
 	hl.exec_cmd("sudo incy")
+	hl.exec_cmd("/usr/lib/pam_kwallet_init")
+
 	-- hl.exec_cmd("/home/shd/Portable/TgWsProxy_linux_amd64 Telegram")
 end)
