@@ -42,3 +42,4 @@ tmux/plugins/
 !.zshrc
 !.ignore
 !configuration.nix
+!.mimeapps.list
