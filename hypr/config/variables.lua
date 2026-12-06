@@ -4,7 +4,7 @@ TERMINAL = "alacritty"
 FILE_MANAGER = "dolphin"
 BROWSER = "chromium"
 EDITOR = "gnome-text-editor --new-window"
-CALCULATOR = "gnome-calculator"
+CALCULATOR = "qalculate-qt"
 
 -- Monitors
 MONITOR1 = ""
