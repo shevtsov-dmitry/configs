@@ -7,6 +7,12 @@
 // custom settings, run the `zed: Open Default Settings` command
 // from the command palette
 {
+  "agent": {
+    "default_profile": "ask",
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
   "proxy": "",
   "terminal": {
     "font_family": "RobotoMono Nerd Font Mono",
@@ -37,25 +43,46 @@
     },
     "provider": "open_ai_compatible_api",
   },
-  "agent": {
-    "default_profile": "minimal",
-    "dock": "right",
-    "sidebar_side": "left",
-    "default_model": {
-      "enable_thinking": false,
-      "provider": "llama.cpp",
-      "model": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
-    },
-  },
+  // "agent": {
+  //   "default_profile": "minimal",
+  //   "dock": "right",
+  //   "sidebar_side": "left",
+  //   "default_model": {
+  //     "enable_thinking": false,
+  //     "provider": "llama.cpp",
+  //     "model": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  //   },
+  // },
+  "language_models": {
+     "openai_compatible": {
+       "Cloud.ru": {
+         "api_url": "https://foundation-models.api.cloud.ru/v1",
+         "available_models": [
+           {
+             "name": "openai/gpt-6-luna",
+             "display_name": "Cloud.ru GPT-6 Luna",
+             "max_tokens": 128000,
+             "capabilities": {
+               "tools": true,
+               "images": false,
+               "parallel_tool_calls": false,
+               "prompt_cache_key": false,
+               "chat_completions": true
+             }
+           }
+         ]
+       }
+     }
+   },
   "vim_mode": true,
   "ui_font_size": 14,
   "buffer_font_family": "Google Sans Code NF",
   "buffer_font_size": 15,
   "buffer_font_weight": 400,
   "theme": {
-    "mode": "light", // system, dark, light
+    "mode": "dark", // system, dark, light
     "light": "Xcode Spartan",
-    "dark": "Aura Dark",
+    "dark": "Aura Dark (Soft Text)",
   },
   "lsp": {
     "jdtls": {
