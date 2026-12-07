@@ -70,9 +70,22 @@ hl.window_rule({
 		title = "^(INCY)$",
 	},
 	float = true,
-	size = { "649", "441" },
+	size = { "439", "433" },
 	center = true,
 })
+
+hl.window_rule({
+	name = "Qalculate Qt",
+	match = {
+		class = "^(io.github.Qalculate.qalculate-qt)$",
+		title = "^(Qalculate!)$",
+	},
+	float = true,
+	size = { "611", "670" },
+	center = true,
+})
+
+--
 hl.window_rule({ match = { class = "^(org\\.kde\\.keditfiletype)$" }, float = true })
 hl.window_rule({
 	match = { class = "^(org\\.kde\\.ark)$" },
