@@ -66,7 +66,7 @@ hl.window_rule({
 hl.window_rule({
 	name = "incy-fixed-window",
 	match = {
-		class = "^(java-lang-Thread)$",
+		class = "^(incy)$",
 		title = "^(INCY)$",
 	},
 	float = true,
