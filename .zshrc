@@ -15,8 +15,8 @@ source "$HOME/.config/zsh/antigen.zsh"
 # Load the oh-my-zsh's library.
 antigen use oh-my-zsh
 
-# antigen theme robbyrussell
-antigen theme gallifrey
+antigen theme robbyrussell
+# antigen theme gallifrey
 
 # Bundles from the default repo (robbyrussell's oh-my-zsh).
 antigen bundle git
@@ -53,8 +53,8 @@ setopt hist_ignore_dups
 setopt hist_find_no_dups
 
 eval "$(zoxide init --cmd cd zsh)"
-# eval "$(fzf --zsh)" # NON DEBIAN
-source /usr/share/doc/fzf/examples/key-bindings.zsh # DEBIAN
+eval "$(fzf --zsh)" # NON DEBIAN
+#source /usr/share/doc/fzf/examples/key-bindings.zsh # DEBIAN
 
 # bindings
 bindkey '^p' history-search-backward
