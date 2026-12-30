@@ -1,0 +1,42 @@
+# ==============================================================================
+# Input
+# Enable NumLock for the first physical keyboard; later devices inherit current locks.
+# https://docs.noctalia.dev/umbriel/input/
+#
+# [input]
+# x11_input_allow = false # true lets any X11 app control the desktop without a prompt
+# tiled_edge_resize = false # true resizes tiled windows by dragging their edges
+#
+[input.keyboard]
+numlock_toggle = true
+layout = "us,ru"
+options = "caps:super"
+track_layout = "global"
+# Focus can follow the pointer across tiled, floating, and pinned windows.
+#
+[input.focus]
+follows_mouse = "sloppy" # follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
+# hover_raises = false # Hover focuses only; clicks and keybinds raise.
+# hover_raise_delay_ms = 500 # Focus immediately, raise after staying over a window for 500 ms.
+# refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
+
+# Confine touch input to one display.
+#
+# [input.touch]
+# enabled = true
+# map_to_output = "eDP-1"
+
+# Touchpad swipes per finger count and direction: "workspaces", "overview",
+# "overview_spread", or "none". https://docs.noctalia.dev/umbriel/input/#touchpad-gestures
+#
+# [input.touchpad.gestures.four_finger]
+# up = "overview"
+# down = "overview_spread"
+
+# ==============================================================================
+# Global shortcut overrides use exact application and shortcut IDs.
+# An empty value disables a shortcut; new IDs still require physical approval.
+#
+# [global_shortcuts."org.example.App"]
+# "push-to-talk" = "Mod+Shift+M"
+# "toggle-overlay" = ""

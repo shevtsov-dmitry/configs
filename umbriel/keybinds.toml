@@ -1,0 +1,406 @@
+# ==============================================================================
+# Keybinds — Hyprland configuration migrated to Umbriel
+# Mod = SUPER
+# ==============================================================================
+
+[keybinds]
+
+
+# ==============================================================================
+# NEW FEATURES — ADDITIONAL WINDOW MANAGEMENT
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# WINDOW STATES
+# ------------------------------------------------------------------------------
+
+# Maximize / minimize / restore
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+# "Mod+Ctrl+Shift+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+
+# Pin window above others
+"Mod+Alt+I" = { action = "window-toggle-pinned", repeat = false }
+
+# Center floating window
+"Mod+Alt+C" = { action = "window-center", repeat = false }
+
+# Switch focus between floating and tiled windows
+"Mod+Alt+T" = "window-focus-switch-floating"
+
+# ------------------------------------------------------------------------------
+# WINDOW SWAPPING
+# ------------------------------------------------------------------------------
+
+# Swap windows without changing focus
+# "Mod+Shift+Alt+Up" = "window-swap-up"
+# "Mod+Shift+Alt+Down" = "window-swap-down"
+# "Mod+Shift+Alt+Left" = "window-swap-left"
+# "Mod+Shift+Alt+Right" = "window-swap-right"
+
+# Swap next / previous in layout order
+# "Mod+Alt+N" = "window-swap-next"
+# "Mod+Alt+P" = "window-swap-previous"
+
+# ------------------------------------------------------------------------------
+# COLUMN MANAGEMENT
+# ------------------------------------------------------------------------------
+
+# Move columns
+"Mod+Ctrl+Alt+H" = "column-move-left"
+"Mod+Ctrl+Alt+L" = "column-move-right"
+
+# Move column to beginning / end
+"Mod+Ctrl+Alt+Home" = "column-move-to-first"
+"Mod+Ctrl+Alt+End" = "column-move-to-last"
+
+# Center focused column in viewport
+"Mod+Alt+V" = "column-center"
+
+# Focus first / last column
+"Mod+Alt+Home" = "column-focus-first"
+"Mod+Alt+End" = "column-focus-last"
+
+# ------------------------------------------------------------------------------
+# TAB GROUPS
+# ------------------------------------------------------------------------------
+
+# Toggle tabbed display
+"Mod+Alt+W" = { action = "column-toggle-tabbed", repeat = false }
+
+# Navigate tabs
+"Mod+Alt+Comma" = "column-focus-tab-previous"
+"Mod+Alt+Period" = "column-focus-tab-next"
+
+# Reorder tabs
+"Mod+Ctrl+Alt+Comma" = "column-move-tab-previous"
+"Mod+Ctrl+Alt+Period" = "column-move-tab-next"
+
+# Tab bar visibility
+"Mod+Alt+B" = "column-toggle-tab-bar"
+
+# Explicitly show / hide tab bar
+"Mod+Ctrl+Alt+B" = "column-hide-tab-bar"
+
+# ------------------------------------------------------------------------------
+# ADVANCED WINDOW FOCUS
+# ------------------------------------------------------------------------------
+
+# Focus across outputs when reaching an edge
+"Mod+Ctrl+Up" = "window-focus-or-output-up"
+"Mod+Ctrl+Down" = "window-focus-or-output-down"
+"Mod+Ctrl+Left" = "window-focus-or-output-left"
+"Mod+Ctrl+Right" = "window-focus-or-output-right"
+
+# Cross workspace when reaching vertical edges
+"Mod+Ctrl+Alt+Up" = "window-focus-or-workspace-up"
+"Mod+Ctrl+Alt+Down" = "window-focus-or-workspace-down"
+
+# ------------------------------------------------------------------------------
+# MOVE WINDOWS BETWEEN OUTPUTS
+# ------------------------------------------------------------------------------
+
+"Mod+Ctrl+Alt+Shift+Up" = "window-move-to-output-up"
+"Mod+Ctrl+Alt+Shift+Down" = "window-move-to-output-down"
+"Mod+Ctrl+Alt+Shift+Left" = "window-move-to-output-left"
+"Mod+Ctrl+Alt+Shift+Right" = "window-move-to-output-right"
+
+# Move to next / previous output
+"Mod+Ctrl+Alt+N" = "window-move-to-output-next"
+"Mod+Ctrl+Alt+P" = "window-move-to-output-previous"
+
+# ------------------------------------------------------------------------------
+# WORKSPACE NAVIGATION
+# ------------------------------------------------------------------------------
+
+# Next / previous workspace
+"Mod+Ctrl+J" = "workspace-next"
+"Mod+Ctrl+K" = "workspace-previous"
+
+# Return to previously active workspace
+"Mod+Ctrl+Backspace" = "workspace-focus-last"
+
+# # Move current workspace in workspace list
+# "Mod+Ctrl+Shift+J" = "workspace-move-down"
+# "Mod+Ctrl+Shift+K" = "workspace-move-up"
+
+# Move window silently between adjacent workspaces
+"Mod+Shift+J" = "window-move-to-workspace-silent-next"
+"Mod+Shift+K" = "window-move-to-workspace-silent-previous"
+
+# Move entire column between workspaces
+"Mod+Ctrl+Shift+Alt+J" = "column-move-to-workspace-next"
+"Mod+Ctrl+Shift+Alt+K" = "column-move-to-workspace-previous"
+
+# ------------------------------------------------------------------------------
+# LAYOUT MANAGEMENT
+# ------------------------------------------------------------------------------
+
+# Cycle workspace layout modes
+"Mod+Ctrl+Space" = "workspace-set-layout toggle"
+
+# Arrange stacking workspace using temporary layouts
+"Mod+Ctrl+Alt+1" = "workspace-arrange scrolling"
+"Mod+Ctrl+Alt+2" = "workspace-arrange dwindle"
+"Mod+Ctrl+Alt+3" = "workspace-arrange master"
+
+# Master / stack management
+"Mod+Alt+N" = "layout-master-count-increase"
+"Mod+Alt+Shift+N" = "layout-master-count-decrease"
+
+# ------------------------------------------------------------------------------
+# ADVANCED SIZING
+# ------------------------------------------------------------------------------
+
+# Cycle primary extent (column width / master width / horizontal split)
+"Mod+Alt+Equal" = "window-cycle-primary-extent"
+"Mod+Alt+Minus" = "window-cycle-primary-extent-back"
+
+# Cycle secondary extent (row height / vertical split)
+"Mod+Ctrl+Alt+Equal" = "window-cycle-secondary-extent"
+"Mod+Ctrl+Alt+Minus" = "window-cycle-secondary-extent-back"
+
+# ------------------------------------------------------------------------------
+# FLOATING WINDOW OPACITY
+# ------------------------------------------------------------------------------
+
+# Increase / decrease opacity
+"Mod+Alt+O" = "window-modify-opacity 0.05"
+"Mod+Alt+Shift+O" = "window-modify-opacity -0.05"
+
+# Reset opacity to default
+"Mod+Ctrl+Alt+O" = "window-set-opacity reset"
+
+# ------------------------------------------------------------------------------
+# WINDOW REGIONS (STACKING LAYOUT)
+# ------------------------------------------------------------------------------
+
+# Half-screen placement
+"Mod+Ctrl+F1" = "window-set-region left"
+"Mod+Ctrl+F2" = "window-set-region right"
+"Mod+Ctrl+F3" = "window-set-region top"
+"Mod+Ctrl+F4" = "window-set-region bottom"
+
+# Quarter-screen placement
+"Mod+Ctrl+Alt+F5" = "window-set-region top_left"
+"Mod+Ctrl+Alt+F6" = "window-set-region top_right"
+"Mod+Ctrl+Alt+F7" = "window-set-region bottom_left"
+"Mod+Ctrl+Alt+F8" = "window-set-region bottom_right"
+
+# Restore original floating window geometry
+"Mod+Ctrl+Alt+Backspace" = "window-clear-region"
+
+# ------------------------------------------------------------------------------
+# OVERVIEWS
+# ------------------------------------------------------------------------------
+
+# Workspace overview
+"Mod+O" = { action = "overview-toggle", repeat = false }
+
+# Global window spread (all workspaces and outputs)
+"Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+
+# ------------------------------------------------------------------------------
+# SCRATCHPAD EXTENSIONS
+# ------------------------------------------------------------------------------
+
+# Cycle scratchpad windows
+"Mod+Alt+PageUp" = "scratchpad-window-cycle-previous"
+"Mod+Alt+PageDown" = "scratchpad-window-cycle"
+
+# Show only next / previous scratchpad window
+"Mod+Ctrl+PageDown" = "scratchpad-window-show-next"
+"Mod+Ctrl+PageUp" = "scratchpad-window-show-previous"
+
+# Focus next visible scratchpad window
+"Mod+Alt+Tab" = "scratchpad-focus-next"
+
+# Restore focused scratchpad window to original workspace
+"Mod+Ctrl+Alt+S" = { action = "window-restore-from-scratchpad", repeat = false }
+
+# ==============================================================================
+# END OF NEW FEATURES
+# ==============================================================================
+# ------------------------------------------------------------------------------
+# WINDOW MANAGEMENT
+# ------------------------------------------------------------------------------
+
+# Kill / close
+"Mod+Escape" = { action = "window-kill", repeat = false }
+"Mod+Alt+Q" = { action = "window-close", repeat = false }
+
+# Window state
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+Alt+F" = { action = "window-toggle-fullscreen", repeat = false }
+# "Mod+Alt+F" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+"Mod+W" = { action = "layout-toggle-split", repeat = false }
+
+# Focus
+"Alt+Tab" = "window-focus-next"
+
+# Noctalia window switcher
+"Mod+Tab" = "spawn noctalia msg window-switcher"
+
+# ------------------------------------------------------------------------------
+# QUICK RESIZE
+# ------------------------------------------------------------------------------
+
+# Umbriel uses fractional resizing instead of Hyprland's pixel-based resizing.
+# These values are approximate and depend on the active layout.
+
+"Mod+Ctrl+Shift+Right" = "window-modify-width-right 0.02"
+"Mod+Ctrl+Shift+L" = "window-modify-width-right 0.02"
+"Mod+Ctrl+Shift+Left" = "window-modify-width-left 0.02"
+"Mod+Ctrl+Shift+H" = "window-modify-width-left 0.02"
+"Mod+Ctrl+Shift+Up" = "window-modify-height-up 0.02"
+"Mod+Ctrl+Shift+K" = "window-modify-height-up 0.02"
+"Mod+Ctrl+Shift+Down" = "window-modify-height-down 0.02"
+"Mod+Ctrl+Shift+J" = "window-modify-height-down 0.02"
+
+# ------------------------------------------------------------------------------
+# APPLICATIONS & LAUNCHER
+# ------------------------------------------------------------------------------
+
+# Replace commands below with your actual applications.
+"Mod+Return" = { action = "spawn alacritty", repeat = false }
+"Mod+E" = { action = "spawn dolphin", repeat = false }
+"Mod+N" = { action = "spawn nvim", repeat = false }
+"Mod+C" = { action = "spawn qalculate-qt", repeat = false }
+"Mod+B" = { action = "spawn chromium", repeat = false }
+
+# System monitor
+"Ctrl+Shift+Escape" = { action = "spawn  alacritty -e btop", repeat = false }
+
+# Noctalia panels
+"Mod+Z" = "spawn noctalia msg settings-toggle"
+"Mod+X" = "spawn noctalia msg panel-toggle control-center"
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Period" = "spawn noctalia msg panel-toggle launcher /emo"
+"Ctrl+Alt+Delete" = "spawn noctalia msg panel-toggle session"
+
+# ------------------------------------------------------------------------------
+# HARDWARE CONTROLS
+# ------------------------------------------------------------------------------
+
+# Audio
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+
+# Media
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"Mod+R" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+
+# Brightness
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# ------------------------------------------------------------------------------
+# UTILITIES
+# ------------------------------------------------------------------------------
+
+# Color picker
+"Mod+P" = "spawn hyprpicker -a"
+
+# Screenshots
+"Print" = "spawn noctalia msg screenshot-region"
+"Mod+Shift+S" = "spawn noctalia msg screenshot-region"
+"Mod+Print" = "spawn noctalia msg screenshot-all"
+
+# OCR
+"Mod+Shift+D" = "spawn normcap"
+
+# Wallpaper
+"Mod+Shift+W" = "spawn noctalia msg panel-toggle wallpaper"
+
+# Clipboard
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+
+# Notifications
+"Mod+A" = "spawn noctalia msg panel-toggle control-center notifications"
+
+# ------------------------------------------------------------------------------
+# WORKSPACES & MONITORS
+# ------------------------------------------------------------------------------
+
+# Switch workspace (1–10, where 0 = 10)
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+0" = "workspace-switch --index 10"
+
+# Move window to workspace without following
+"Mod+Alt+1" = "window-move-to-workspace --index 1"
+"Mod+Alt+2" = "window-move-to-workspace --index 2"
+"Mod+Alt+3" = "window-move-to-workspace --index 3"
+"Mod+Alt+4" = "window-move-to-workspace --index 4"
+"Mod+Alt+5" = "window-move-to-workspace --index 5"
+"Mod+Alt+6" = "window-move-to-workspace --index 6"
+"Mod+Alt+7" = "window-move-to-workspace --index 7"
+"Mod+Alt+8" = "window-move-to-workspace --index 8"
+"Mod+Alt+9" = "window-move-to-workspace --index 9"
+"Mod+Alt+0" = "window-move-to-workspace --index 10"
+
+# Focus adjacent windows
+"Mod+Up" = "window-focus-up"
+"Mod+K" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+J" = "window-focus-down"
+"Mod+Left" = "window-focus-left"
+"Mod+H" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+L" = "window-focus-right"
+
+# Move windows directionally
+"Mod+Alt+Up" = "window-move-up"
+"Mod+Alt+K" = "window-move-up"
+"Mod+Alt+Down" = "window-move-down"
+"Mod+Alt+J" = "window-move-down"
+"Mod+Alt+Left" = "window-move-left"
+"Mod+Alt+H" = "window-move-left"
+"Mod+Alt+Right" = "window-move-right"
+"Mod+Alt+L" = "window-move-right"
+
+# Move between outputs
+# "Mod+Shift+F12" = "spawn $HOME/scripts/dp-only"
+# "Mod+Shift+F11" = "spawn $HOME/scripts/hdmi-only"
+
+# Disable all outputs
+"Ctrl+Alt+L" = "dpms-off"
+
+# Focus next/previous output (additional useful bindings)
+# "Mod+Ctrl+Right" = "output-focus-right"
+# "Mod+Ctrl+Left" = "output-focus-left"
+
+# ------------------------------------------------------------------------------
+# SCRATCHPAD
+# ------------------------------------------------------------------------------
+
+"Mod+Alt+S" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+S" = "scratchpad-toggle"
+
+# ------------------------------------------------------------------------------
+# MOUSE WINDOW MANAGEMENT
+# ------------------------------------------------------------------------------
+# <M-D-o><M-D-o>
+
+# "Mod+MouseLeft" = "window-move-drag"
+# "Mod+MouseRight" = "window-resize-drag"
+
+
+# ------------------------------------------------------------------------------
+# LAYOUTS
+# ------------------------------------------------------------------------------
+
+"Mod+Space" = { action = "keyboard-layout-next", repeat = false }
+
+# ==============================================================================
