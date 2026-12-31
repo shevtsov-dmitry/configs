@@ -5,7 +5,6 @@
 #
 [appearance.blur]
 radius = 3
-
 # Applications using ext_background_effect_v1 ask for blur on their own surface.
 # Set to false to ignore their requests by default; window rules can override it.
 # client_requests = true
@@ -45,3 +44,6 @@ radius = 3
 # [colors]
 # backdrop = "#000000FF"
 
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 28
