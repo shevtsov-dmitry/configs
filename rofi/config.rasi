@@ -4,6 +4,7 @@
 //@theme "/home/shd/.local/share/rofi/themes/spotlight-dark.rasi"
 
 configuration {
+  dpi: 192;
   show-icons: true;
 }
 @theme "themes/simple-tokyonight.rasi"

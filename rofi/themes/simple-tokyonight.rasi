@@ -32,7 +32,7 @@ element-icon, element-text, scrollbar {
 
 window {
   location : center;
-  width    : 280px;
+  width    : 500px;
   x-offset : 4px;
   y-offset : 26px;
 
